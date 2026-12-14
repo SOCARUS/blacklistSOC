@@ -1165,3 +1165,5 @@ https://vvestalw.ghost.io/
 https://moziw.com/vvestalw/
 https://westlaw-signon.com
 http://apirequestaccess.com/cfirm.php?token=QsKjQ1pEd43R33hJ1xV4LQwIVE8
+http://91.92.43.233:9091/download/svhost.exe
+http://132.243.175.158:8008/finalnimagent.exe
